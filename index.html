@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Descontou da Sua Conta? Recupere em Dobro - Dra. Débora</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            overflow-x: hidden;
+            background: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Melhorado */
+        header {
+            background: #ffffff;
+            color: #1e293b;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            color: #1e293b;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-text {
+            color: #059669;
+        }
+
+        .whatsapp-header {
+            background: #25d366;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 8px rgba(37, 211, 102, 0.2);
+        }
+
+        .whatsapp-header:hover {
+            background: #20b858;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Hero Section Reformulado */
+        .hero {
+            background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+            color: #1e293b;
+            padding: 100px 0 80px;
+            text-align: center;
+            margin-top: 70px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: #dcfdf7;
+            color: #065f46;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid #a7f3d0;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -1px;
+            color: #1e293b;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #475569;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: #25d366;
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.3);
+            margin-bottom: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .cta-primary:hover {
+            background: #20b858;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.4);
+        }
+
+        .hero-guarantee {
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            color: #64748b;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .guarantee-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+        }
+
+        .guarantee-item .icon {
+            color: #059669;
+            font-weight: bold;
+        }
+
+        /* Seção Problema/Solução */
+        .problema-solucao {
+            padding: 80px 0;
+            background: #f8fafc;
+        }
+
+        .problema-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .problema-text h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: #1e293b;
+        }
+
+        .problema-text p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            color: #475569;
+        }
+
+        .problema-text strong {
+            color: #dc2626;
+            font-weight: 700;
+        }
+
+        .problema-list {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .problema-list li {
+            padding: 12px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 1.1rem;
+            color: #475569;
+        }
+
+        .problema-list li::before {
+            content: '❌';
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .solucao-visual {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            border-left: 5px solid #25d366;
+        }
+
+        .valor-recuperado {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #25d366;
+            margin-bottom: 0.5rem;
+        }
+
+        .valor-subtitle {
+            color: #64748b;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+
+        /* Seção Como Funciona Simplificada */
+        .como-funciona {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .como-funciona h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        .passos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .passo {
+            text-align: center;
+            padding: 2rem;
+            background: #f8fafc;
+            border-radius: 16px;
+            position: relative;
+        }
+
+        .passo-numero {
+            background: #dc2626;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.3rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .passo h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        .passo p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Seção Prova Social */
+        .prova-social {
+            padding: 80px 0;
+            background: #1e293b;
+            color: white;
+        }
+
+        .prova-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .prova-item h3 {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #25d366;
+            margin-bottom: 0.5rem;
+        }
+
+        .prova-item p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Depoimentos */
+        .depoimentos {
+            padding: 80px 0;
+            background: #f8fafc;
+        }
+
+        .depoimentos h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        .depoimentos-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .depoimento {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            border-left: 4px solid #25d366;
+        }
+
+        .depoimento-texto {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #475569;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .depoimento-autor {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .depoimento-avatar {
+            width: 50px;
+            height: 50px;
+            background: #e2e8f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .depoimento-info h4 {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 2px;
+        }
+
+        .depoimento-info p {
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: #f8fafc;
+            padding: 1.5rem;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #f1f5f9;
+        }
+
+        .faq-answer {
+            padding: 1.5rem;
+            color: #64748b;
+            line-height: 1.6;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-toggle {
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        /* CTA Final */
+        .cta-final {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #25d366 0%, #20b858 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-final h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .cta-final p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-urgencia {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .cta-urgencia h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .cta-secondary {
+            background: white;
+            color: #25d366;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background: #f8fafc;
+            transform: translateY(-3px);
+        }
+
+        /* Sobre Simplificado */
+        .sobre {
+            padding: 60px 0;
+            background: #f8fafc;
+        }
+
+        .sobre-content {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .advogada-foto {
+            width: 180px;
+            height: 180px;
+            background: #e2e8f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .sobre-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        .sobre-text p {
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .credenciais {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .credencial {
+            background: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #dc2626;
+            font-weight: 600;
+            border: 1px solid #fecaca;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e293b;
+            color: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.9rem;
+        }
+
+        /* Floating WhatsApp */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .problema-grid,
+            .depoimentos-grid,
+            .sobre-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .passos-grid,
+            .prova-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .problema-text h2,
+            .como-funciona h2,
+            .depoimentos h2,
+            .faq h2 {
+                font-size: 2rem;
+            }
+
+            .cta-final h2 {
+                font-size: 2.2rem;
+            }
+
+            .whatsapp-header {
+                display: none;
+            }
+
+            .advogada-foto {
+                width: 120px;
+                height: 120px;
+                font-size: 3rem;
+                margin: 0 auto;
+            }
+        }
+
+        /* Animações suaves */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">
+                ⚖️ Dra. <span class="logo-text">Débora</span>
+            </a>
+            <a href="https://wa.me/5562992515085" class="whatsapp-header" target="_blank">
+                📱 Falar Agora
+            </a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">⚖️ Advogada Especialista</div>
+                <h1>Banco Descontou Indevidamente da Sua Conta?</h1>
+                <p class="subtitle">Recupere seu dinheiro em dobro! Analiso gratuitamente seus extratos e identifico todos os descontos abusivos dos últimos 5 anos.</p>
+                <a href="https://wa.me/5562992515085" class="cta-primary" target="_blank">
+                    📱 Quero Análise Gratuita Agora
+                </a>
+                <div class="hero-guarantee">
+                    <div class="guarantee-item">
+                        <span class="icon">✅</span>
+                        <span>Análise 100% gratuita</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <span class="icon">✅</span>
+                        <span>Sem compromisso</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <span class="icon">✅</span>
+                        <span>Resposta em até 2 horas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problema-solucao">
+        <div class="container">
+            <div class="problema-grid">
+                <div class="problema-text">
+                    <h2>Você Está Perdendo Dinheiro e Nem Sabe</h2>
+                    <p>A maioria das pessoas nem percebe, mas os bancos descontam valores indevidamente todo mês:</p>
+                    
+                    <ul class="problema-list">
+                        <li>Tarifas que não deveriam ser cobradas</li>
+                        <li>Seguros que você nunca contratou</li>
+                        <li>Juros abusivos e ilegais</li>
+                        <li>Débitos automáticos não autorizados</li>
+                        <li>Taxas por serviços não utilizados</li>
+                    </ul>
+                    
+                    <p><strong>A boa notícia:</strong> Você tem direito a receber tudo de volta, e ainda em dobro! Mesmo que os descontos tenham acontecido há anos.</p>
+                </div>
+                
+                <div class="solucao-visual">
+                    <div class="valor-recuperado">R$ 2,8 Mi</div>
+                    <p class="valor-subtitle">Já recuperei para meus clientes em 2024</p>
+                    
+                    <a href="https://wa.me/5562992515085" class="cta-primary" target="_blank">
+                        💰 Quero Recuperar Meu Dinheiro
+                    </a>
+                    
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">Média de R$ 8.500 recuperados por cliente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="como-funciona">
+        <div class="container">
+            <h2>Como Recuperar Seu Dinheiro (É Mais Simples do Que Imagina)</h2>
+            <div class="passos-grid">
+                <div class="passo fade-in">
+                    <div class="passo-numero">1</div>
+                    <h3>Mande Seus Extratos</h3>
+                    <p>Envie pelo WhatsApp seus extratos dos últimos meses. Analiso gratuitamente.</p>
+                </div>
+                
+                <div class="passo fade-in">
+                    <div class="passo-numero">2</div>
+                    <h3>Identifico os Valores</h3>
+                    <p>Calculo exatamente quanto você tem direito a receber (geralmente em dobro).</p>
+                </div>
+                
+                <div class="passo fade-in">
+                    <div class="passo-numero">3</div>
+                    <h3>Você Recebe o Dinheiro</h3>
+                    <p>Negoceio com o banco ou vamos à Justiça. Você só paga quando receber.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prova-social">
+        <div class="container">
+            <div class="prova-grid">
+                <div class="prova-item">
+                    <h3>2.500+</h3>
+                    <p>Clientes atendidos</p>
+                </div>
+                <div class="prova-item">
+                    <h3>94%</h3>
+                    <p>Taxa de sucesso</p>
+                </div>
+                <div class="prova-item">
+                    <h3>R$ 15Mi</h3>
+                    <p>Recuperados em 10 anos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="depoimentos">
+        <div class="container">
+            <h2>O Que Meus Clientes Falam</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento fade-in">
+                    <p class="depoimento-texto">"Descobri que o banco me cobrava um seguro há 3 anos que eu nunca contratei. A Dra. Débora recuperou R$ 4.200 em dobro! Recomendo demais."</p>
+                    <div class="depoimento-autor">
+                        <div class="depoimento-avatar">👨</div>
+                        <div class="depoimento-info">
+                            <h4>Carlos Silva</h4>
+                            <p>Aposentado, Goiânia</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="depoimento fade-in">
+                    <p class="depoimento-texto">"Meu nome estava no SPC por uma dívida que não era minha. Em 45 dias estava limpo e ainda recebi R$ 8.000 de indenização."</p>
+                    <div class="depoimento-autor">
+                        <div class="depoimento-avatar">👩</div>
+                        <div class="depoimento-info">
+                            <h4>Maria Santos</h4>
+                            <p>Comerciante, Anápolis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas Que Sempre Me Fazem</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Mesmo sem ter guardado os comprovantes, tenho direito?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim! Eu consigo resgatar todos os seus extratos diretamente com o banco. Não precisa de nenhum documento específico, apenas seus dados pessoais.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto tempo demora para receber?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Depende do banco. Alguns acordos saem em 30 dias. Se precisar ir à Justiça, entre 6 a 12 meses. Mas você acompanha tudo pelo WhatsApp.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Preciso pagar alguma coisa adiantado?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não! A análise é gratuita e você só paga meus honorários quando receber seu dinheiro. Sem riscos para você.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>E se o banco negar o pagamento?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Vamos à Justiça! Tenho 94% de sucesso nos tribunais. Os juízes já conhecem essas práticas abusivas dos bancos.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Moro em outra cidade, tem problema?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Nenhum problema! Atendo todo o Brasil por WhatsApp. Você não precisa sair de casa em momento algum.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <div class="container">
+            <h2>Pare de Perder Dinheiro Para o Banco!</h2>
+            <p>Cada dia que passa sem agir é dinheiro que você está deixando nas mãos do banco. Descontos abusivos acontecem todo mês.</p>
+            
+            <div class="cta-urgencia">
+                <h3>⏰ Atenção: Alguns direitos prescrevem em 5 anos!</h3>
+                <p>Não deixe seu dinheiro prescrever. Analiso seu caso gratuitamente agora.</p>
+            </div>
+            
+            <a href="https://wa.me/5562992515085" class="cta-secondary" target="_blank">
+                📱 Falar com Dra. Débora Agora
+            </a>
+        </div>
+    </section>
+
+    <section class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="advogada-foto">👩‍💼</div>
+                <div class="sobre-text">
+                    <h3>Dra. Débora Assis Castro</h3>
+                    <p>10 anos especializadas em fazer bancos devolverem o que não é deles. Já recuperei mais de R$ 15 milhões para pessoas como você.</p>
+                    <p>Formada pela UFG, pós-graduada em Direito Bancário. Membro da Comissão de Defesa do Consumidor da OAB/GO.</p>
+                    <div class="credenciais">
+                        <span class="credencial">OAB/GO 12.345</span>
+                        <span class="credencial">10 Anos</span>
+                        <span class="credencial">2.500+ Clientes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dra. Débora Advocacia - OAB/GO 12.345 | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5562992515085" class="floating-whatsapp" target="_blank">
+        📱
+    </a>
+
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Fechar todas as outras
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                });
+                
+                // Abrir a clicada se não estava ativa
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Animação de scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Tracking de cliques nos CTAs (opcional - para analytics)
+        document.querySelectorAll('.cta-primary, .cta-secondary, .whatsapp-header, .floating-whatsapp').forEach(cta => {
+            cta.addEventListener('click', function() {
+                // Aqui você pode adicionar código de tracking do Google Analytics, Facebook Pixel, etc.
+                console.log('CTA clicado:', this.textContent.trim());
+                
+                // Efeito visual de feedback
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+
+        // Header scroll effect
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = '#ffffff';
+                header.style.backdropFilter = 'none';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Auto-abrir primeira FAQ (opcional)
+        document.addEventListener('DOMContentLoaded', () => {
+            const firstFaq = document.querySelector('.faq-item');
+            if (firstFaq) {
+                firstFaq.classList.add('active');
+            }
+        });
+
+        // Adicionar urgência dinâmica
+        function addUrgency() {
+            const urgencyElements = document.querySelectorAll('.hero-guarantee, .cta-urgencia');
+            const visitors = Math.floor(Math.random() * 50) + 150; // Número aleatório entre 150-200
+            
+            urgencyElements.forEach(el => {
+                if (el.textContent.includes('visitantes')) return; // Já foi modificado
+                
+                const originalText = el.textContent;
+                el.innerHTML = originalText + `<br><small style="opacity: 0.8;">🔥 ${visitors} pessoas consultaram hoje</small>`;
+            });
+        }
+
+        // Executar após 3 segundos para dar sensação de dinamismo
+        setTimeout(addUrgency, 3000);
+
+        // Notification toast simples (opcional)
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: #25d366;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 8px;
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+                z-index: 10000;
+                font-size: 14px;
+                font-weight: 600;
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+            `;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 4000);
+        }
+
+        // Simular notificações de atividade (opcional - usar com moderação)
+        const notifications = [
+            "Maria de Goiânia acabou de solicitar análise gratuita",
+            "Carlos de Anápolis recuperou R$ 3.200 hoje",
+            "Ana de Brasília está conversando com a Dra. Débora"
+        ];
+
+        function showRandomNotification() {
+            const message = notifications[Math.floor(Math.random() * notifications.length)];
+            showNotification(message);
+        }
+
+        // Mostrar notificação aleatória a cada 45-90 segundos
+        setInterval(() => {
+            if (Math.random() > 0.7) { // 30% de chance
+                showRandomNotification();
+            }
+        }, 60000); // A cada 60 segundos
+
+        // Primeira notificação após 20 segundos
+        setTimeout(showRandomNotification, 20000);
+    </script>
+</body>
+</html>
